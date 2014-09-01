@@ -1,5 +1,5 @@
 ### Authentication
-All requests should have include in its header content the following key-pair:
+All requests should include in its header content the following key-pair:
 > `'authorization' : 'bitmarket-sec <[generated API token](https://merchants.bitmarket.ph/token)>'`
 
 
