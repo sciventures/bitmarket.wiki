@@ -1,1 +1,1 @@
-(c) Bitmarket.ph. 2014
+&copy; Bitmarket.ph. 2014
