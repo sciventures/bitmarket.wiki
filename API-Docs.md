@@ -1,8 +1,11 @@
-* You will need a Token 
+### Authentication
+All requests should have include in its header content the following key-pair:
+> `'authorization' : 'bitmarket-sec <[generated API token](https://merchants.bitmarket.ph/token)>'`
 
-* Invoice Endpoint
+
+### Invoice Endpoint
 This endpoint allows you to create a Bitcoin invoice.
-> https://api.bitmarket.ph/invoice
+> endpoint: `https://api.bitmarket.ph/invoice`
 
 Send a POST request with the following payload:
 > * Peso amount - Value in Philippine Pesos you want to invoice.
@@ -21,3 +24,7 @@ Python example POST:
 `printf("Hello World")`
 
 
+
+### Callback URL
+Your callback URL (passed in the invoice creation) will be hit with the following requests:
+> ``
