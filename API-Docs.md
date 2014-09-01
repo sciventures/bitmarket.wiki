@@ -18,7 +18,7 @@ Send a POST request with the following payload:
 Our server would send the following response:
 > * Paylink URL - 
 > * Invoice ID - 
-
+  
 > _Heads up! Any URL parameters appended to the endpoint will be sent back to your callback URL. Useful for your internal tracking._
 ?iFrame - Optional. set to `TRUE` if you want an iFrame version of the Paylink returned.
 
