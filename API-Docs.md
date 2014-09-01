@@ -2,6 +2,7 @@
 All requests should include in its header content the following key-pair:
 > `'authorization' : 'bitmarket-sec <[generated API token](https://merchants.bitmarket.ph/token)>'`
 
+***
 
 ### Invoice Endpoint
 This endpoint allows you to create a Bitcoin invoice.
@@ -25,6 +26,7 @@ PHP example POST:
 Python example POST:
 `printf("Hello World")`
 
+***
 
 ### Callback URL
 Your callback URL (passed in the invoice creation) will be hit with the following requests:
