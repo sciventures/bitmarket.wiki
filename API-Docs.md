@@ -11,6 +11,8 @@ This endpoint allows you to create a Bitcoin invoice.
 Send a POST request with the following payload:
 > * Peso amount - Value in Philippine Pesos you want to invoice.
 > * Callback URL - Your URL where we will be sending payment confirmations.
+> * Success URL
+> * Error URL
 
 
 Our server would send the following response:
