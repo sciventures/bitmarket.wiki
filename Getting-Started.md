@@ -1,6 +1,6 @@
 ## Getting Started
 
-### 1. Sign-up to become a Bitmarket.ph Merchant.
+### 1. Sign-up to become a Bitmarket.ph Merchant
 Go to http://merchants.bitmarket.ph/ to sign-up for a free merchant account. Once your account is approved, you should be able to login and generate a token.
 
 ### 2. Generate a token
