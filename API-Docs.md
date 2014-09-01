@@ -1,6 +1,6 @@
 ### Authentication
-All requests should include in its header content the following key-pair:
-> `'authorization' : 'bitmarket-sec <[generated API token](https://merchants.bitmarket.ph/token)>'`
+All requests should include your [generated API token](https://merchants.bitmarket.ph/token) in its header content the following key-pair:
+> `'authorization' : 'bitmarket-sec <generated token>'`
 
 ***
 
@@ -19,6 +19,7 @@ Our server would send the following response:
 > * Paylink URL - 
 > * Invoice ID - 
 
+> _Heads up! Any URL parameters appended to the endpoint will be sent back to your callback URL. Useful for your internal tracking._
 ?iFrame - Optional. set to `TRUE` if you want an iFrame version of the Paylink returned.
 
 CURL example POST:
