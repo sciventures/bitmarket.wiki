@@ -5,7 +5,7 @@ All requests should have include in its header content the following key-pair:
 
 ### Invoice Endpoint
 This endpoint allows you to create a Bitcoin invoice.
-> endpoint: `https://api.bitmarket.ph/invoice`
+> `POST https://api.bitmarket.ph/invoice`
 
 Send a POST request with the following payload:
 > * Peso amount - Value in Philippine Pesos you want to invoice.
