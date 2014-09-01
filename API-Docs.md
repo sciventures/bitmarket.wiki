@@ -9,10 +9,11 @@ This endpoint allows you to create a Bitcoin invoice.
 > `POST https://api.bitmarket.ph/invoice`
 
 Send a POST request with the following payload:
-> * Peso amount - Value in Philippine Pesos you want to invoice.
-> * Callback URL - Your URL where we will be sending payment confirmations.
-> * Success URL
-> * Error URL
+> * `id` - Invoice ID.
+> * `amount` - Value in Philippine Pesos you want to invoice.
+> * `callback_url` - Your URL where we will be sending payment confirmations.
+> * `success_url` - Your URL where we will be sending the user after a successful transaction.
+> * `error_url` - Your URL where we will be sending the user if an error was encountered.
 
 
 Our server would send the following response:
@@ -34,5 +35,10 @@ Python example POST:
 ***
 
 ### Callback URL
-Your callback URL (passed in the invoice creation) will be hit with the following requests:
-> ``
+Your callback URL (passed in the invoice creation) will be hit with the following POST request:
+> * `id` - Invoice ID.
+> * `amount` - Value in Philippine Pesos you want to invoice.
+> * `confirmation` - Your URL where we will be sending payment confirmations. 0 to 6;
+
+_Plus any additional URL parameters sent on the invoice endpoint will sent here. _
+**We will be sending a total of 6 confirmations plus a payment seen notice (confirmation=0) to your callback URL. Please make sure to respond with an HTTP status of 200. If your response's body is equal to 1, our server will not send the succeeding confirmations, if any.**
