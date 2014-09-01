@@ -40,5 +40,5 @@ Your callback URL (passed in the invoice creation) will be hit with the followin
 > * `amount` - Value in Philippine Pesos you want to invoice.
 > * `confirmation` - Your URL where we will be sending payment confirmations. 0 to 6;
 
-_Plus any additional URL parameters sent on the invoice endpoint will sent here. _
+_Plus any additional URL parameters sent on the invoice endpoint will sent here._  
 **We will be sending a total of 6 confirmations plus a payment seen notice (confirmation=0) to your callback URL. Please make sure to respond with an HTTP status of 200. If your response's body is equal to 1, our server will not send the succeeding confirmations, if any.**
