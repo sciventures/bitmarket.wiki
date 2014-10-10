@@ -1,10 +1,10 @@
-### Authentication
+# Authentication
 All requests should include your [generated API token](https://merchants.bitmarket.ph/token) in its header content in the following key-pair format:
 > `'authorization' : 'bitmarket-sec <generated token>'`
 
 ***
 
-### Invoice Endpoint
+# Invoice Endpoint
 This endpoint allows you to create a Bitcoin invoice.
 > `POST https://api.bitmarket.ph/invoice`
 
@@ -31,7 +31,7 @@ Python example POST:
 `printf("Hello World")`
 
 
-Callback URL
+### Callback URL
 Your callback URL (passed in the invoice creation) will be hit with the following POST request:
 > * `timestamp` -  Timestamp formatted in 
 > * `invoice_id` - Invoice ID
@@ -39,7 +39,7 @@ Your callback URL (passed in the invoice creation) will be hit with the followin
 
 ***  
   
-### Paylink Endpoint
+# Paylink Endpoint
 This endpoint allows you to build a Bitmarket.ph Paylink.
 > `GET https://api.bitmarket.ph/invoice/{id}/paylink`
 > * `{id}` - Invoice ID.
