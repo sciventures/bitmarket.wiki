@@ -1,5 +1,5 @@
 * [Home](home)
 * [Getting Started](Getting-Started)
-* [API Docs](API-Docs)
+* [API Documentation](API-Documentation)
 * [E-Commerce Plugins](E-Commerce-Plugins)
   
