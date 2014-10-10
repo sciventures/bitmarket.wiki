@@ -9,16 +9,17 @@ This endpoint allows you to create a Bitcoin invoice.
 > `POST https://api.bitmarket.ph/invoice`
 
 Send a POST request with the following payload:
-> * `id` - Invoice ID.
 > * `amount` - Value in Philippine Pesos you want to invoice.
-> * `callback_url` - Your URL where we will be sending payment confirmations.
-> * `success_url` - Your URL where we will be sending the user after a successful transaction.
-> * `error_url` - Your URL where we will be sending the user if an error was encountered.
+> * `callback` - Your URL where we will be sending payment confirmations.
+> * `redirectURL` - Your URL where we will be sending the user after a successful transaction.
 
+Our server will respond with a JSON object with the following keys:
+'success' => 'invoice created', 'id' => $invoice->id)
 
-Our server would send the following response:
-> * Paylink URL - 
-> * Invoice ID - 
+> *  `success` - This key will have a value of "invoice created".
+> * `id` - ID of the invoice generated.
+
+_Heads up! If there was an error in the generation of an invoice, the response will be a JSON object with an `error` key and the error message as its value._  
   
 _Heads up! Any URL parameters appended to the endpoint will be sent back to your callback URL. Useful for your internal tracking._  
 ?iFrame - Optional. set to `TRUE` if you want an iFrame version of the Paylink returned.
