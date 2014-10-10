@@ -44,7 +44,7 @@ This endpoint allows you to build a Bitmarket.ph Paylink.
 > `GET https://api.bitmarket.ph/invoice/{id}/paylink`
 > * `{id}` - Invoice ID.
 
-Our server will respond with a JSON object with the `code` key. This code should be built like this:
+Our server will respond with a JSON object with the `code` key. This `code` should be used to build the Paylink URL which you would redirect to or insert inside an iFrame like this:
 `https://pay.bitmarket.ph/{code}`
 Optionally, you can append `?iframe=true` to the Paylink if you want to insert the invoice page inside an iframe.  
 > `https://pay.bitmarket.ph/{code}?iframe`
