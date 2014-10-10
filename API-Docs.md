@@ -20,8 +20,6 @@ Our server will respond with a JSON object with the following keys:
 > * `id` - ID of the invoice generated.
 
 _Heads up! If there was an error in the generation of an invoice, the response will be a JSON object with an `error` key and the error message as its value._  
-  
-_Heads up! ???? Any URL parameters appended to the endpoint will be sent back to your callback URL. Useful for your internal tracking._  
 
 CURL example POST:
 `echo "Hello World"`
@@ -48,5 +46,5 @@ This endpoint allows you to build a Bitmarket.ph Paylink.
 
 Our server will respond with a JSON object with the `code` key. This code should be built like this:
 `https://pay.bitmarket.ph/{code}`
-Optionally, you can append `?iframe=true` to the Paylink if you want to insert the invoice page inside an iframe.   > `https://pay.bitmarket.ph/{code}?iframe`
-'success' => 'invoice created', 'id' => $invoice->id)
+Optionally, you can append `?iframe=true` to the Paylink if you want to insert the invoice page inside an iframe.  
+> `https://pay.bitmarket.ph/{code}?iframe`
