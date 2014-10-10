@@ -2,9 +2,9 @@
 A typical Bitcoin payment is initiated as such:
 
 0. Make sure to [authenticate](#authentication) all requests.
-1. Generate an [Invoice](#invoice-endpoint). You will get an `Invoice ID`.
-2. Use that `Invoice ID` to generate a [Paylink](#paylink-endpoint).
-3. Your [Callback URL](#callback-url) should get a POST request when the user has successfully paid. You will get an `Invoice ID` and `Payment ID` from this POST.
+1. Generate an [invoice](#invoice-endpoint). You will get an `Invoice ID`.
+2. Use that `Invoice ID` to generate a [paylink](#paylink-endpoint).
+3. Your [callback URL](#callback-url) should get a POST request when the user has successfully paid. You will get an `Invoice ID` and `Payment ID` from this POST.
 4. Use that `Payment ID` to get more info on the [payment](#payment-endpoint).
 
 
