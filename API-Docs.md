@@ -21,8 +21,7 @@ Our server will respond with a JSON object with the following keys:
 
 _Heads up! If there was an error in the generation of an invoice, the response will be a JSON object with an `error` key and the error message as its value._  
   
-_Heads up! Any URL parameters appended to the endpoint will be sent back to your callback URL. Useful for your internal tracking._  
-?iFrame - Optional. set to `TRUE` if you want an iFrame version of the Paylink returned.
+_Heads up! ???? Any URL parameters appended to the endpoint will be sent back to your callback URL. Useful for your internal tracking._  
 
 CURL example POST:
 `echo "Hello World"`
@@ -33,13 +32,21 @@ PHP example POST:
 Python example POST:
 `printf("Hello World")`
 
-***
 
-### Callback URL
+Callback URL
 Your callback URL (passed in the invoice creation) will be hit with the following POST request:
-> * `id` - Invoice ID.
-> * `amount` - Value in Philippine Pesos you want to invoice.
-> * `confirmation` - Your URL where we will be sending payment confirmations. 0 to 6;
+> * `timestamp` -  Timestamp formatted in 
+> * `invoice_id` - Invoice ID
+> * `payment_id` - Payment ID
 
-_Plus any additional URL parameters sent on the invoice endpoint will sent here._  
-**We will be sending a total of 6 confirmations plus a "payment seen" notice (confirmation=0) to your callback URL. Please make sure to respond with an HTTP status of 200. If your response's body is equal to 1, our server will not send the succeeding confirmations, if any.**
+***  
+  
+### Paylink Endpoint
+This endpoint allows you to build a Bitmarket.ph Paylink.
+> `GET https://api.bitmarket.ph/invoice/{id}/paylink`
+> * `{id}` - Invoice ID.
+
+Our server will respond with a JSON object with the `code` key. This code should be built like this:
+`https://pay.bitmarket.ph/{code}`
+Optionally, you can append `?iframe=true` to the Paylink if you want to insert the invoice page inside an iframe.   > `https://pay.bitmarket.ph/{code}?iframe`
+'success' => 'invoice created', 'id' => $invoice->id)
