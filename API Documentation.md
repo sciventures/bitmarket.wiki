@@ -1,3 +1,13 @@
+# Introduction
+A typical Bitcoin payment is initiated as such:
+
+0. Make sure to [Authenticate](#Authentication) 
+1. Generate an [Invoice](#Invoice-Endpoint). You will get an `Invoice ID`.
+2. Use that `Invoice ID` to generate a [Paylink](#Paylink-Endpoint).
+3. Your [Callback URL](#Callback-URL) should get a POST request when the user has successfully paid. You will get an `Invoice ID` and `Payment ID` from this POST.
+4. Use that `Payment ID` to get more info on the [payment](#Payment-Endpoint).
+
+
 # Authentication
 All requests should include your [generated API token](https://merchants.bitmarket.ph/token) in its header content in the following key-pair format:
 > `'authorization' : 'bitmarket-sec <generated token>'`
