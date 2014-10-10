@@ -74,3 +74,5 @@ Our server will respond with a JSON encoded Payment object with the following de
 > * `invoice` -  Invoice object
 > * `company` -  Company object
 > * `client` -  Client object
+
+_What's important to note is the `status_id` which will be `1` if status of payment is "for remittance" or `2` if status of payment is "remitted". `status_id` of `1` or `2` means  that the transaction is complete as far as the customer is concerned._
