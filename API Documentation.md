@@ -48,3 +48,19 @@ Our server will respond with a JSON object with the `code` key. This `code` shou
 `https://pay.bitmarket.ph/{code}`  
 Optionally, you can append `?iframe=true` to the Paylink if you want to insert the invoice page inside an iframe.  
 > `https://pay.bitmarket.ph/{code}?iframe=true`
+
+***  
+  
+# Payment Endpoint
+This endpoint allows you to build a Bitmarket.ph Paylink.
+> `GET https://api.bitmarket.ph/payment/{id}`
+> * `{id}` - Payment ID.
+
+Our server will respond with a JSON encoded Payment object with the following details:
+> * `id` -  Payment ID
+> * `timestamp` -  Timestamp
+> * `btcamount` - Amount in Bitcoin
+> * `status_id` = Status of payment
+> * `invoice` -  Invoice object
+> * `company` -  Company object
+> * `client` -  Client object
