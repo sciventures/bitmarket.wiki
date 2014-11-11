@@ -18,7 +18,7 @@ All requests should include your [generated API token](https://merchants.bitmark
 This endpoint allows you to create a Bitcoin invoice.
 > `POST https://api.bitmarket.ph/invoice`
 
-Send a POST request with the following payload:
+Send a POST request with the following payload encoded in JSON:
 > * `amount` - Value in Philippine Pesos you want to invoice.
 > * `callback` - Your URL where we will be sending payment confirmations.
 > * `redirectURL` - Your URL where we will be sending the user after a successful transaction.
