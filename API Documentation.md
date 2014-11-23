@@ -10,7 +10,7 @@ A typical Bitcoin payment is initiated as such:
 
 # Authentication
 All requests should include your [generated API token](https://merchants.bitmarket.ph/token) in its header content in the following key-pair format:
-> `'authorization' : 'bitmarket-sec <generated token>'`
+> `'Authorization' : 'bitmarket-sec <generated token>'`
 
 ***
 
