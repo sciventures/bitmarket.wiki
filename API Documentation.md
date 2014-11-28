@@ -87,4 +87,4 @@ Allows you to subscribe to invoice payment notifications via socket.io
 To subscribe to a notification for invoice {id}
 >socket.emit('subscribe', {channel:[{name: 'invoice', invoice_id: `invoice`}]});
 
-When an invoice is pad, our server will send a `paid` socket.io message including the invoice id
+When an invoice is paid, our server will send a `paid` socket.io message including the invoice id
