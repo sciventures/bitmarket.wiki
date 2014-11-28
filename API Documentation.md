@@ -76,3 +76,15 @@ Our server will respond with a JSON encoded Payment object with the following de
 > * `client` -  Client object
 
 _What's important to note is the `status_id` which will be `1` if status of payment is "for remittance" or `2` if status of payment is "remitted". `status_id` of `1` or `2` means  that the transaction is complete as far as the customer is concerned._
+
+
+***  
+  
+# Websocket Notification
+Allows you to subscribe to invoice payment notifications via socket.io
+> `ws://api.bitmarket.ph:8080`
+
+To subscribe to a notification for invoice {id}
+>socket.emit('subscribe', {channel:[{name: 'invoice', invoice_id: `invoice`}]});
+
+When an invoice is pad, our server will send a `paid` socket.io message including the invoice id
