@@ -15,6 +15,8 @@ All requests should include your [generated API token](https://merchants.bitmark
 ***
 
 # Invoice Endpoint
+
+## Create an Invoice
 This endpoint allows you to create a Bitcoin invoice.
 > `POST https://api.bitmarket.ph/invoice`
 
@@ -47,6 +49,7 @@ Your callback URL (passed in the invoice creation) will be hit with the followin
 > * `invoice_id` - Invoice ID
 > * `payment_id` - Payment ID
 
+## Read an Invoice
 You may also retrieve an invoice via a GET request:
 > GET https://api.bitmarket.ph/invoice/{id}
 
