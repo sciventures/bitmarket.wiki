@@ -47,6 +47,9 @@ Your callback URL (passed in the invoice creation) will be hit with the followin
 > * `invoice_id` - Invoice ID
 > * `payment_id` - Payment ID
 
+You may also retrieve an invoice via a GET request:
+> GET https://api.bitmarket.ph/invoice/{id}
+
 ***  
   
 # Paylink Endpoint
